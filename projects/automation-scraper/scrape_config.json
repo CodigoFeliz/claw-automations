@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {
+      "url": "https://example.com/product",
+      "instructions": "Extrae el precio, nombre del producto, y disponibilidad. Si hay ofertas, menciónalas."
+    }
+  ]
+}

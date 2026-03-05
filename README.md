@@ -1,9 +1,18 @@
 # 🦞 Claw Automations
-Automatizaciones con OpenClaw e IA.
-## 🎯 Servicios
-1. Bot de WhatsApp con OpenClaw
-2. Scraping inteligente y reportes automáticos
-3. Procesamiento de documentos con IA
-4. Consultoría e implementación OpenClaw
-## 📬 Contacto
+
+Automatizaciones reales, listas para usar. Solo añade tus API keys.
+
+## 🚀 Proyectos
+
+| Proyecto | Descripción | Tecnología |
+|----------|-------------|------------|
+| [WhatsApp Agent](projects/whatsapp-agent) | Bot de WhatsApp con IA (Nvidia) | Twilio + Flask + OpenRouter |
+| [Smart Scraper](projects/automation-scraper) | Scraping + análisis IA automático | BeautifulSoup + OpenRouter |
+| [DocuMind AI](projects/docs-ai-processor) | Procesador de PDFs con IA | PyPDF2 + OpenRouter |
+| [OpenClaw Setup Guide](projects/openclaw-setup-guide) | Tutorial completo de instalación | Docker + OpenClaw |
+
+## 📖 [Servicios ofrecidos](services.md)
+
+## 💼 Contacto
 Tito - Codigo Felíz
+tito@clawautomations.com
